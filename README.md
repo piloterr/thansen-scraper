@@ -15,8 +15,8 @@ Use it for price monitoring, assortment tracking, competitor analysis, product r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Thansen Product API](#thansen-product-api) | `/v2/thansen/product` | 2 | One car part from thansen.dk. query is the full product URL. Prices stay in Danish kroner. |
-| [Thansen Search API](#thansen-search-api) | `/v2/thansen/search` | 2 | Car parts and accessories on thansen.dk. query is a parts keyword such as oliefilter, or a full search URL. page starts at 1. |
+| [Thansen Product API](#thansen-product-api) | `/v2/thansen/product` | 200 | One car part from thansen.dk. query is the full product URL. Prices stay in Danish kroner. |
+| [Thansen Search API](#thansen-search-api) | `/v2/thansen/search` | 200 | Car parts and accessories on thansen.dk. query is a parts keyword such as oliefilter, or a full search URL. page starts at 1. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 One car part from thansen.dk. query is the full product URL. Prices stay in Danish kroner.
 
-`GET | POST https://api.piloterr.com/v2/thansen/product` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/thansen/product` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -156,7 +156,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Car parts and accessories on thansen.dk. query is a parts keyword such as oliefilter, or a full search URL. page starts at 1.
 
-`GET | POST https://api.piloterr.com/v2/thansen/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/thansen/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -323,7 +323,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/thansen/product` **2**, `/v2/thansen/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/thansen/product` **200**, `/v2/thansen/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Thansen API return?
 
